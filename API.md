@@ -164,6 +164,7 @@ VITE_CATALOG_API_BASE_URL=https://api.example.com
 
 Если API возвращает неуспех/невалидный JSON, клиент показывает ошибку пользователю и не добавляет локализацию в БД.
 
+
 ## 7. install_instructions
 
 `install_instructions` всегда передается как строка JSON.

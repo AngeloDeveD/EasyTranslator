@@ -31,6 +31,7 @@ futures-util = "0.3" # Нужна для чтения потока скачив�
 tempfile = "3" # Для безопасного создания временных файлов
 sha2 = "0.11.0"
 fs2 = "0.4"
+tauri-plugin-http = "2"
 
 [target.'cfg(windows)'.dependencies]
 winreg = "0.52"
