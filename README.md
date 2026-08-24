@@ -1,6 +1,8 @@
 [![Русский](https://img.shields.io/badge/Язык-Русский-green.svg)](README_rus.md)
 [![Roadmap](https://img.shields.io/badge/Roadmap-00A2ff)](ROADMAP.md)
 
+# ЭТО СТАРАЯ ВЕРСИЯ РЕПО. НЕАКТУАЛЬНО!!!!
+
 # EasyTranslator: Simple Translation Installation for Games
 
 **EasyTranslator** is a program that lets you install a localization with a language not officially supported in the game itself. You don't need to search for a translation for your game every time. The only thing you need to do is launch the program, select the game, and click the **Install** button — and you're done! The program will handle everything else for you.
